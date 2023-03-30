@@ -2,7 +2,7 @@
 
 Attendees: Bryan, David, Ilias, Luca, Xavier
 Date: March 28, 2023
-Scrum Master: Bryan
+Scrum Master: David
 
 # Resume
 
