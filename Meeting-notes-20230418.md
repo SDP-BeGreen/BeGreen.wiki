@@ -1,3 +1,9 @@
+# Team Weekly
+
+Attendees: Bryan, David, Ilias, Luca, Xavier
+Date: April 18, 2023
+Scrum Master: Ilias
+
 # Resume
 
 Team members have made progress on their tasks, with some already completing them and others still working on them. They have encountered a few challenges, especially with testing Google Maps. So far, the total hours spent in the sprint range from 2 to 15 hours per person.
