@@ -17,7 +17,7 @@ During this sprint, I was able to complete both of my assigned tasks. Firstly, I
 
 However, the bootcamp mentioned that the Google Maps API is not easily testable, so it was impossible to achieve a full coverage. In total, these two tasks took me approximately 20 hours to complete.
 
-## Luca
+## Luca (Scrum master)
 
 I was really busy this sprint with midterms and a few other things and I did not manage to find enough time to advance on my tasks. 
 I thought I would still be able to make a PR for my first task but I encoutered a lot of bugs with the testing part and I thus decided to work on this in the following sprint. I'll try to put more time than usual on the next sprint to catch up with this one.
