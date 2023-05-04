@@ -10,7 +10,8 @@ This sprint went smoothly, thanks to the collaborative and supportive team envir
 
 ## Ilias (Scrum Master)
 
-
+This sprint I've worked on a single task that was much more long than expected. This was due to the fact that each modification propagated to other parts of the project. I've aborted the ones that were too far from my initial task and I think it was a good choice.
+Moreover, since the app starts to take a good shape, the group work converges so it increases conflicts, and thus, increases the merging time. Overall, I am satisfied of my code for this sprint, next time I will try to have more concise tasks.
 
 ## Luca 
 
