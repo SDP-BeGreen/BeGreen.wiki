@@ -1,18 +1,18 @@
-Team review
+# Team review
 
 
-Individual review
-Bryan
+# Individual review
+## Bryan
 
 
-David
+## David
 
 
-Ilias
+## Ilias (Scrum Master)
 
 
 
-Luca (Scrum Master)
+## Luca 
 
 
-Xavier
+## Xavier
