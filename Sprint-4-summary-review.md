@@ -16,3 +16,6 @@ This sprint went smoothly, thanks to the collaborative and supportive team envir
 
 
 ## Xavier
+During this sprint, I realized I had begun a task (paging3) far too early in the project and that some missing features were required before I had even started. 
+So I learned to take more time planning and thinking to organize a better sprint. I also faced some issues with testing Fragment Manager which still give me a headache but made me understand more the Android environment. 
+Overall I'm pretty happy with the content and the progress of this sprint. 
