@@ -6,6 +6,7 @@
 This sprint went smoothly, thanks to the collaborative and supportive team environment. My teammates offered valuable insights and suggestions, which I will explore in the next sprint. I participate in code reviews and assist my colleagues every time I could to contribute as well in this collaboration. Overall, I am pleased with the app's appearance.
 
 ## David
+In this sprint I started a new feature for the app, a section to handle meetings. I learned that trying to design an interface to provide all the required functionality takes a long time, as one have to think about all the possible use cases, as once the interface starts to be used, it's hard to modify it. But I learned a lot of things while doing it, and it will help me develop the next features faster as I already thought about some of them. I also try to help my colleagues as much as I could whenever they were facing issues that I already encountered before. Overall this was a good sprint for me, I am happy with the new functionalities that I could implement.
 
 
 ## Ilias (Scrum Master)
