@@ -16,6 +16,7 @@ Moreover, since the app starts to take a good shape, the group work converges so
 
 ## Luca 
 
+I managed to catch up with the work I had to do last sprint: since I hardly merged anything last sprint, I worked more this sprint and I am happy with the new features I added to the app. I did not have major problems with respect to coding except for a few tests concerning Mockito that still do not want to work. I asked David and he might have spotted the bug, I did not have time to try debugging but I keep that in mind for the next sprint.
 
 ## Xavier
 During this sprint, I realized I had begun a task (paging3) far too early in the project and that some missing features were required before I had even started. 
