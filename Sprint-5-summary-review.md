@@ -1,0 +1,2 @@
+# Bryan 
+During this sprint, I was able to complete the offline authentication feature, which is mandatory for our application to be used offline. However, due to my work duties outside of EPFL, I was unable to invest the required time to implement local caching for photos, an enhancement that would have further ameliorated the app. Despite this, my teammates exhibited immense understanding and support for my situation, for which I'm sincerely grateful. I still made my contribution with review of a Pull Request. 
