@@ -3,3 +3,6 @@ This sprint was quite confusing as it lasted only one week, requiring us to prio
 
 ## Xavier
 During this sprint I mainly focused on improving the test coverage by finishing the testinng of Contest Creation. I reallized how CI coulb be annoying on big project and so is the android developement for trying to make it works through most devices. I was also really busy as all graded project are due this and the next week, as well as my bachelor thesis. 
+
+## David
+In this sprint, I focused on making the tests for the map in the contest creation work. But unfortunately I had to give up in the end, as the CI started to behave weirdly, more is explained in the related PR. Otherwise I also helped my teammates when they needed, to wrap up their tasks and try to finish the project in time.
