@@ -1,2 +1,5 @@
 ## Ilias
 This sprint was quite confusing as it lasted only one week, requiring us to prioritize the most important features for completion. Fortunately, I was able to successfully complete my two assigned tasks. The first task primarily involved implementing a fetching algorithm for the feed, enabling users to view posts from users they follow. As for the second task, it was about removing unnecessary UI components from the profile fragment and establishing a connection between the follow/unfollow button and the database. The long wait for CI tests during this sprint was a big challenge because they took a lot of time, which I didn't include when calculating my work hours to keep it fair. Overall, I am satisfied with the outcome of my work during this sprint.
+
+## Xavier
+During this sprint I mainly focused on improving the test coverage by finishing the testinng of Contest Creation. I reallized how CI coulb be annoying on big project and so is the android developement for trying to make it works through most devices. I was also really busy as all graded project are due this and the next week, as well as my bachelor thesis. 
