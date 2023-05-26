@@ -9,3 +9,6 @@ In this sprint, I focused on making the tests for the map in the contest creatio
 
 ## Luca
 This one week sprint was quite intense, there was a lot of buggy features we still had to fix and I spent a lot of time working on them. I struggled a bit on using and initializing viewmodels in my tests but thanks to David we managed to make those tests work. 
+
+## Bryan
+Unfortunately, I was unable to complete a crucial feature for the app this week. This will have some impact on the overall functionality of Begreen. I lack of time during this week to complete the task which is a direct consequence of my previous sprint where I was unable to invest the required time in the code development due to my professional obligations. I sincerely apologize to my teammates, who have all been very understanding and supportive. The responsibility for the failure to deliver offline capabilities is all on me and I would like to take full responsibility for it. 
